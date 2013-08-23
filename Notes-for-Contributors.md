@@ -15,16 +15,16 @@ The average size of a function in the Yadda codebase is around 3 lines, I'd like
 #### Else considered harmful
 I don't mind guard conditions (an if statement near the top of a function that returns immediately or throws an exception), but try very hard to avoid else statements. They are typically hiding a fork in behaviour that is probably better handled with polymorphism. Yadda only has one else statement in the whole codebase.
 
-### Booleans make bad parameters
+#### Booleans make bad parameters
 Passing booleans as parameters leads to else statements. Else statements are bad. Use polymorphism instead.
 
-### Avoid Inheritance
+#### Avoid Inheritance
 I prefer composition, mixins or duck typing to classic Java style inheritance hierarchies.
 
 #### Encapsulate, encapsulate, encapsulate
 Did you know that the NASA Mars Climate Orbiter disintegrated because they didn't encapsulate quantities? The system on the ground sent thrust instructions in pound-seconds, but the flight system on the orbiter expected them in newton-seconds. When your software leaks primatives bad things happen. Please your behaviour and data as private as possible.
 
-### Automated Tests
+#### Automated Tests
 Yadda's code base is pretty well tested and will continue to be so.
 
 #### Syntax
