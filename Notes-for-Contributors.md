@@ -22,7 +22,7 @@ Passing booleans as parameters leads to else statements. Else statements are bad
 I prefer composition, mixins or duck typing to classic Java style inheritance hierarchies.
 
 #### Encapsulate, encapsulate, encapsulate
-Did you know that the NASA Mars Climate Orbiter disintegrated because they didn't encapsulate quantities? The system on the ground sent thrust instructions in pound-seconds, but the flight system on the orbiter expected them in newton-seconds. When your software leaks primitives bad things happen. Please your behaviour and data as private as possible.
+Did you know that the NASA Mars Climate Orbiter disintegrated because they didn't encapsulate quantities? The system on the ground sent thrust instructions in pound-seconds, but the flight system on the orbiter expected them in newton-seconds. When your software leaks primitives bad things happen. Please keep your behaviour and data as private as possible.
 
 #### No Comment
 There are two valid uses for comments. The first is to explain why you are forced to do something dumb or confusing - maybe you're working around a bug in a 3rd party library or implementing a complicated algorithm. If you use comments to explain code that is confusing for some other reason, then instead of writing the comment, take the time to simplify the code. The second valid use of comments is a one or two liner explaining the "job" of a class. This forces you to think about the purpose and scope of the class before you write it. If you find yourself writing comments to visually separate blocks of code, this is telling you that you should split the block up into separate classes or functions.
