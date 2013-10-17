@@ -13,7 +13,7 @@ I don't want to force Yadda's user base to install underscore/lo-dash or async, 
 The average size of a function in the Yadda codebase is around 3 lines, I'd like to keep it this way.
 
 #### Else considered harmful
-I don't mind guard conditions (an if statement near the top of a function that returns immediately or throws an exception), but try very hard to avoid else statements. They are typically hiding a fork in behaviour that is probably better handled with polymorphism. Yadda only has ~~two~~ one else statement in the whole codebase.
+I don't mind guard conditions (an if statement near the top of a function that returns immediately or throws an exception), but try very hard to avoid else statements. They are typically hiding a fork in behaviour that is probably better handled with polymorphism. Yadda only has one else statement in the whole codebase.
 
 #### Booleans make bad parameters
 Passing booleans as parameters leads to else statements. Else statements are bad. Use polymorphism instead.
