@@ -10,7 +10,7 @@ Before working on an improvement, consider creating an issue for it. It may be s
 I don't want to force Yadda's user base to install underscore/lo-dash or async, so even though I like these libraries and would love to use them in the Yadda code base I've resisted.
 
 #### Very Small Functions
-The average size of a function in the Yadda codebase is around 3 lines, I'd like to keep it this way.
+The average size of a function in the Yadda codebase is around 2.5 lines, I'd like to keep it this way.
 
 #### Else considered harmful
 I don't mind guard conditions (an if statement near the top of a function that returns immediately or throws an exception), but try very hard to avoid else statements. They are typically hiding a fork in behaviour that is probably better handled with polymorphism. Yadda only has one else statement in the whole codebase.
